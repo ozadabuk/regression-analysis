@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-15T11:14:34.363778Z",
+  "_captured_run_id": "r_2c8d86a642f348e1af0777673d310c63",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: WORK.IMPORT data set was successfully created.",
+    "NOTE: The data set WORK.A2 has 40 observations and 11 variables.",
+    "NOTE: PROCEDURE REG used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

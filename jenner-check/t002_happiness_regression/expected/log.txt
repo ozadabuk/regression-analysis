@@ -1,0 +1,79 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* sample rows standing in for 2019.csv, written where the script's FILENAME points */
+4          filename mockcsv '2019.csv';
+5          data _null_;
+6            file mockcsv;
+7            if _n_=1 then put 'Overall rank,Country or region,Score,GDP per capita,Social support,Healthy life expectancy,Freedom to make life choices,Generosity,Perceptions of corruption';
+8            infile datalines;
+9            input;
+10           put _infile_;
+11         datalines;
+52         ;
+53         run;
+NOTE: Writing to fileref mockcsv (/tmp/work/r_2c8d86a642f348e1af0777673d310c63/2019.csv)
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+54
+55         FILENAME REFFILE '2019.csv';
+56         PROC IMPORT DATAFILE=REFFILE
+57         DBMS=CSV
+58         OUT=WORK.IMPORT;
+59         GETNAMES=YES;
+60         RUN;
+40 rows created in WORK.IMPORT from REFFILE.
+NOTE: WORK.IMPORT data set was successfully created.
+NOTE: PROCEDURE IMPORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+61         /*Here is a full model that is constructed*/
+62         proc reg data=work.import;
+63         model Score = GDP_per_capita Social_support Healthy_life_expectancy
+64         Freedom_to_make_life_choices Generosity Perceptions_of_corruption/clb lackfit;
+65         output out=a2 p=pred r=resid;
+66         /*here is the stepwise regression selection*/
+67         proc reg data=work.import;
+NOTE: The data set WORK.A2 has 40 observations and 11 variables.
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+68         model Score = GDP_per_capita Social_support Healthy_life_expectancy
+69         Freedom_to_make_life_choices Generosity Perceptions_of_corruption /
+70         selection = stepwise;
+71         Run;
+72         /*here is the new model after the stepwise selection, includes VIF, Cooks D for diagnostics*/
+73         proc reg data=work.import plots=COOKSD;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+74         model Score = GDP_per_capita Social_support Healthy_life_expectancy
+75         Freedom_to_make_life_choices Perceptions_of_corruption / vif clb lackfit
+76         influence tol r partial ;
+77         /*Possible box cox in case we need to transform our Y variable*/
+78         proc transreg;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+79         model boxcox(Score) = identity(GDP_per_capita) identity(Social_support)
+80         identity(Healthy_life_expectancy) identity(Freedom_to_make_life_choices)
+81         identity(Perceptions_of_corruption) ;
+82         run;
+NOTE: PROCEDURE TRANSREG used (Total process time):
+      real time           0.18 seconds
+      cpu time            0.16 seconds
+      
+
+

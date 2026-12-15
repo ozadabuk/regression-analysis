@@ -1,0 +1,100 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          filename mockhap 'happy.txt';
+4          data _null_;
+5            file mockhap;
+6            infile datalines;
+7            input;
+8            put _infile_;
+9          datalines;
+50         ;
+51         run;
+NOTE: Writing to fileref mockhap (/tmp/work/r_90d56101d47a425a8e2e52318a902cc6/happy.txt)
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+52
+53         /* WLS*/
+54         FILENAME happy 'happy.txt';
+55         data a1;
+56         infile happy;
+57         input Score GDP_per_capita Social_support Healthy_life_expectancy
+58         Freedom_to_make_life_choices Generosity Perceptions_of_corruption;
+59         ods graphics on;
+60         proc reg data=a1;
+NOTE: Reading from fileref happy (happy.txt)
+
+NOTE: 40 records were read from the infile HAPPY.
+NOTE: The data set WORK.A1 has 40 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+NOTE: ODS Graphics is ON (format=SVG).
+61         model Score=GDP_per_capita Social_support Healthy_life_expectancy
+62         Freedom_to_make_life_choices Perceptions_of_corruption / clb;
+63         output out=a2 r=resid;
+64         run;
+65         ods graphics off;
+66         data a2;
+NOTE: The data set WORK.A2 has 40 observations and 8 variables.
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+NOTE: ODS Graphics is OFF.
+67         set a2;
+68         absr=abs(resid);
+69         sqrr=resid*resid;
+70         proc reg data = a2;
+
+NOTE: There were 40 observations read from the data set WORK.A2.
+NOTE: The data set WORK.A2 has 40 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+71         model absr = GDP_per_capita Social_support Healthy_life_expectancy Freedom_to_make_life_choices
+72         Perceptions_of_corruption;
+73         output out=a3 p=shat;
+74         data a3;
+NOTE: The data set WORK.A3 has 40 observations and 11 variables.
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+75         set a3;
+76         wt=1/(shat*shat);
+77         ods graphics on;
+78         proc reg data = a3 plots=COOKSD;
+
+NOTE: There were 40 observations read from the data set WORK.A3.
+NOTE: The data set WORK.A3 has 40 observations and 12 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+NOTE: ODS Graphics is ON (format=SVG).
+79         model Score = GDP_per_capita Social_support Healthy_life_expectancy
+80         Freedom_to_make_life_choices Perceptions_of_corruption /clb VIF;
+81         weight wt;
+82         output out = a4 r = resid1;
+83         run;
+84         ods graphics off;
+NOTE: The data set WORK.A4 has 40 observations and 13 variables.
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+NOTE: ODS Graphics is OFF.
+

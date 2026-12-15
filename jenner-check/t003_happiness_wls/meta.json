@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_happiness_wls",
+  "source_file": "regression_happiness.sas",
+  "source_blob_sha": "f70d15292210c6515b9e210055b123aafddc16b1",
+  "source_commit": "c82622af0b03fae28a9facab69d8c937417d7805",
+  "notes": "Weighted least squares sequence: residual-based weights wt=1/shat**2 then PROC REG with WEIGHT, plus diagnostic plots (lines 63-94). happy.txt replaced by 40 sample rows from autoexec.sas; path made relative."
+}

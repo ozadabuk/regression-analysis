@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_happiness_eda",
+  "source_file": "regression_happiness.sas",
+  "source_blob_sha": "f70d15292210c6515b9e210055b123aafddc16b1",
+  "source_commit": "c82622af0b03fae28a9facab69d8c937417d7805",
+  "notes": "Import, PROC MEANS, UNIVARIATE with histograms, SGPLOT boxplot and CORR matrix (lines 1-40). 2019.csv is replaced by 40 sample rows written by autoexec.sas; path made relative."
+}

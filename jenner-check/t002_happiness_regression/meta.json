@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_happiness_regression",
+  "source_file": "regression_happiness.sas",
+  "source_blob_sha": "f70d15292210c6515b9e210055b123aafddc16b1",
+  "source_commit": "c82622af0b03fae28a9facab69d8c937417d7805",
+  "notes": "Import, full PROC REG, stepwise selection, reduced model with influence diagnostics, PROC TRANSREG Box-Cox (lines 1-6, 41-62). 2019.csv replaced by 40 sample rows from autoexec.sas; path made relative."
+}

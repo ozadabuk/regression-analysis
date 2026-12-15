@@ -1,0 +1,91 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* sample rows standing in for 2019.csv, written where the script's FILENAME points */
+4          filename mockcsv '2019.csv';
+5          data _null_;
+6            file mockcsv;
+7            if _n_=1 then put 'Overall rank,Country or region,Score,GDP per capita,Social support,Healthy life expectancy,Freedom to make life choices,Generosity,Perceptions of corruption';
+8            infile datalines;
+9            input;
+10           put _infile_;
+11         datalines;
+52         ;
+53         run;
+NOTE: Writing to fileref mockcsv (/tmp/work/r_b77589f3abaf4e6eba44836a70089561/2019.csv)
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+54
+55         FILENAME REFFILE '2019.csv';
+56         PROC IMPORT DATAFILE=REFFILE
+57         DBMS=CSV
+58         OUT=WORK.IMPORT;
+59         GETNAMES=YES;
+60         RUN;
+40 rows created in WORK.IMPORT from REFFILE.
+NOTE: WORK.IMPORT data set was successfully created.
+NOTE: PROCEDURE IMPORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+61         /*Run simple statistics for all variables*/
+62         proc means data = work.import;
+63         Run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+64         /*Get Histograms for all variables, mainly looked at Score since that will be our Y variables*/
+65         proc univariate data =work.import normal;
+66         var Score
+67         GDP_per_capita
+68         Social_support
+69         Healthy_life_expectancy
+70         Freedom_to_make_life_choices
+71         Generosity
+72         Perceptions_of_corruption;
+73         histogram Score
+74         GDP_per_capita
+75         Social_support
+76         Healthy_life_expectancy
+77         Freedom_to_make_life_choices
+78         Generosity
+79         Perceptions_of_corruption;
+80         Run;
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.47 seconds
+      cpu time            0.46 seconds
+      
+
+81         /*ran a boxplot for score to check for outliers*/
+82         proc sgplot data=work.import ;
+83         vbox Score;
+84         Run;
+NOTE: Listing image output written to ./ods_output/sgplot.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.05 seconds
+      
+
+85         /*here is a correlation matrix for variables*/
+86         proc corr data=work.import plots=matrix(histogram);
+87         var Score
+88         GDP_per_capita
+89         Social_support
+90         Healthy_life_expectancy
+91         Freedom_to_make_life_choices
+92         Generosity
+93         Perceptions_of_corruption;
+94         run;
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.37 seconds
+      cpu time            0.37 seconds
+      
+
+

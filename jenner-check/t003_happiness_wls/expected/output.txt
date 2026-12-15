@@ -1,0 +1,107 @@
+                                                   The Jenner System              11:14 Tuesday, December 15, 2026     1
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: Score                                                
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   5  18.70317   3.74063     43.33    <.0001
+                           Error                  34   2.93498   0.08632                    
+                           Corrected Total        39  21.63815                              
+
+                               Root MSE             0.29381    R-Square            0.8644
+                               Dependent Mean       5.08915    Adj R-Sq            0.8444
+                               Coeff Var            5.77322
+
+                                                  Parameter Estimates                                          
+
+                                                                                          95% Confidence Limits
+                                                 Parameter  Standard                                           
+         Variable                            DF   Estimate     Error   t Value  Pr > |t|       Lower      Upper
+         ----------------------------  --------  ---------  --------  --------  --------  ----------  ---------
+         Intercept                            1    1.80896   0.27668      6.54    <.0001     1.24667    2.37125
+         GDP_per_capita                       1    1.18094   0.11341     10.41    <.0001     0.95046    1.41141
+         Social_support                       1    0.91765   0.17973      5.11    <.0001     0.55239    1.28290
+         Healthy_life_expectancy              1    1.37225   0.24121      5.69    <.0001     0.88206    1.86244
+         Freedom_to_make_life_choices         1    1.14813   0.29810      3.85    0.0005     0.54231    1.75395
+         Perceptions_of_corruption            1    0.92369   0.40273      2.29    0.0281     0.10525    1.74213
+
+                                                   The Jenner System              11:14 Tuesday, December 15, 2026     2
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: absr                                                
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   5   0.12386   0.02477      1.26    0.3046
+                           Error                  34   0.66965   0.01970                    
+                           Corrected Total        39   0.79351                              
+
+                               Root MSE             0.14034    R-Square            0.1561
+                               Dependent Mean       0.23138    Adj R-Sq            0.0320
+                               Coeff Var           60.65390
+
+                                                  Parameter Estimates                              
+
+                                                            Parameter  Standard                    
+                    Variable                            DF   Estimate     Error   t Value  Pr > |t|
+                    ----------------------------  --------  ---------  --------  --------  --------
+                    Intercept                            1    0.11792   0.13216      0.89    0.3785
+                    GDP_per_capita                       1    0.12092   0.05417      2.23    0.0323
+                    Social_support                       1    0.07199   0.08585      0.84    0.4076
+                    Healthy_life_expectancy              1    0.01222   0.11522      0.11    0.9162
+                    Freedom_to_make_life_choices         1   -0.03192   0.14239     -0.22    0.8240
+                    Perceptions_of_corruption            1   -0.19986   0.19237     -1.04    0.3062
+
+                                                   The Jenner System              11:14 Tuesday, December 15, 2026     3
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: Score                                                
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+                                                       Weight: wt
+
+                                                  Analysis of Variance                       
+
+                                                       Sum of      Mean
+                           Source                 DF    Squares    Square   F Value    Pr > F
+                           ---------------  --------  ---------  --------  --------  --------
+                           Model                   5  352.03543  70.40709     46.17    <.0001
+                           Error                  34   51.85396   1.52512                    
+                           Corrected Total        39  403.88939                              
+
+                               Root MSE             1.23496    R-Square            0.8716
+                               Dependent Mean       4.86489    Adj R-Sq            0.8527
+                               Coeff Var           25.38509
+
+                                                  Parameter Estimates                                               
+
+                                                                                               95% Confidence Limits
+                                           Parameter  Standard                       Variance                       
+   Variable                            DF   Estimate     Error   t Value  Pr > |t|  Inflation       Lower      Upper
+   ----------------------------  --------  ---------  --------  --------  --------  ---------  ----------  ---------
+   Intercept                            1    1.94777   0.25815      7.55    <.0001          0     1.42314    2.47239
+   GDP_per_capita                       1    1.13762   0.10966     10.37    <.0001    1.04217     0.91477    1.36046
+   Social_support                       1    0.84199   0.17381      4.84    <.0001    1.01125     0.48876    1.19523
+   Healthy_life_expectancy              1    1.38705   0.20874      6.64    <.0001    1.11621     0.96283    1.81127
+   Freedom_to_make_life_choices         1    0.95975   0.26431      3.63    0.0009    1.18565     0.42261    1.49690
+   Perceptions_of_corruption            1    1.01374   0.37379      2.71    0.0104    1.08660     0.25411    1.77337
+
+
