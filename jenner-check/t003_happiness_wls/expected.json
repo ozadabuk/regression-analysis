@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-15T11:14:34.363986Z",
+  "_captured_run_id": "r_90d56101d47a425a8e2e52318a902cc6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: 40 records were read from the infile HAPPY.",
+    "NOTE: The data set WORK.A1 has 40 observations and 7 variables.",
+    "NOTE: PROCEDURE REG used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

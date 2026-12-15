@@ -1,0 +1,608 @@
+                                                   The Jenner System              11:14 Tuesday, December 15, 2026     1
+
+                                                  The MEANS Procedure
+
+           Variable                         N            Mean         Std Dev         Minimum         Maximum
+           --------------------------------------------------------------------------------------------------
+           Overall_rank                    40      20.5000000      11.6904519       1.0000000      40.0000000
+           Score                           40       5.0891500       0.7448653       3.9200000       6.7140000
+           GDP_per_capita                  40       0.8163750       0.4405883       0.2060000       1.5720000
+           Social_support                  40       0.9993250       0.2625754       0.5210000       1.4950000
+           Healthy_life_expectancy         40       0.5565250       0.2035599       0.2560000       0.9650000
+           Freedom_to_make_life_choices    40       0.3394000       0.1691567       0.1070000       0.5970000
+           Generosity                      40       0.1840750       0.1231160       0.0000000       0.3920000
+           Perceptions_of_corruption       40       0.2660000       0.1205377       0.0280000       0.4450000
+           --------------------------------------------------------------------------------------------------
+
+                                                   The Jenner System              11:14 Tuesday, December 15, 2026     2
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  Score
+
+                                                        Moments
+
+                            N                          40    Sum Weights                 40
+                            Mean                  5.08915    Sum Observations       203.566
+                            Std Deviation      0.74486531    Variance            0.55482434
+                            Skewness           0.28440066    Kurtosis            -0.7026225
+                            Uncorrected SS     1057.61606    Corrected SS        21.6381491
+                            Coeff Variation    14.6363403    Std Error Mean      0.11777355
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     5.089150     Std Deviation            0.74487
+                                 Median   4.945000     Variance                 0.55482
+                                 Mode      .           Range                    2.79400
+                                                       Interquartile Range      1.19450
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  43.21132    Pr > |t|    <.0001
+                                    Sign           M        20    Pr >= |M|   <.0001
+                                    Signed Rank    S       410    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.966993    Pr < W       0.2878
+                              Kolmogorov-Smirnov    D     0.094881    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.044407    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.334796    Pr > A-Sq   >0.2500
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max        6.7140
+                                                 99%             6.7140
+                                                 95%             6.4180
+                                                 90%             6.1570
+                                                 75% Q3          5.6515
+                                                 50% Median      4.9450
+                                                 25% Q1          4.4570
+                                                 10%             4.1200
+                                                 5%              4.0160
+                                                 1%              3.9200
+                                                 0% Min          3.9200
+
+
+                                                  Extreme Observations
+ 
+                                         -----Lowest----        ----Highest----
+ 
+                                          Value      Obs         Value      Obs
+
+                                          3.920       33         6.053       38
+                                          3.961       26         6.261       31
+                                          4.071       39         6.369       36
+                                          4.115        2         6.467       32
+                                          4.125       13         6.714       29
+
+
+                                                   The Jenner System              11:14 Tuesday, December 15, 2026     3
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  GDP_per_capita
+
+                                                        Moments
+
+                            N                          40    Sum Weights                 40
+                            Mean                 0.816375    Sum Observations        32.655
+                            Std Deviation      0.44058834    Variance            0.19411809
+                            Skewness           0.32553933    Kurtosis            -1.2265362
+                            Uncorrected SS      34.229331    Corrected SS        7.57060538
+                            Coeff Variation    53.9688674    Std Error Mean      0.06966313
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.816375     Std Deviation            0.44059
+                                 Median   0.700500     Variance                 0.19412
+                                 Mode      .           Range                    1.36600
+                                                       Interquartile Range      0.76000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   11.7189    Pr > |t|    <.0001
+                                    Sign           M        20    Pr >= |M|   <.0001
+                                    Signed Rank    S       410    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.924030    Pr < W       0.0103
+                              Kolmogorov-Smirnov    D     0.120392    Pr > D       0.1484
+                              Cramer-von Mises      W-Sq  0.137086    Pr > W-Sq    0.0355
+                              Anderson-Darling      A-Sq  0.903854    Pr > A-Sq    0.0205
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max        1.5720
+                                                 99%             1.5720
+                                                 95%             1.5505
+                                                 90%             1.4720
+                                                 75% Q3          1.2325
+                                                 50% Median      0.7005
+                                                 25% Q1          0.4725
+                                                 10%             0.2535
+                                                 5%              0.2340
+                                                 1%              0.2060
+                                                 0% Min          0.2060
+
+
+                                                  Extreme Observations
+ 
+                                         -----Lowest----        ----Highest----
+ 
+                                          Value      Obs         Value      Obs
+
+                                          0.206       16         1.467       32
+                                          0.232       12         1.477       40
+                                          0.236       20         1.541       15
+                                          0.252        2         1.560       31
+                                          0.255        9         1.572        8
+
+
+                                                   The Jenner System              11:14 Tuesday, December 15, 2026     4
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  Social_support
+
+                                                        Moments
+
+                            N                          40    Sum Weights                 40
+                            Mean                 0.999325    Sum Observations        39.973
+                            Std Deviation      0.26257535    Variance            0.06894581
+                            Skewness           0.18623263    Kurtosis            -0.7883858
+                            Uncorrected SS      42.634905    Corrected SS        2.68888677
+                            Coeff Variation    26.2752709    Std Error Mean      0.04151681
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.999325     Std Deviation            0.26258
+                                 Median   0.995000     Variance                 0.06895
+                                 Mode     0.666000     Range                    0.97400
+                                                       Interquartile Range      0.40100
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  24.07037    Pr > |t|    <.0001
+                                    Sign           M        20    Pr >= |M|   <.0001
+                                    Signed Rank    S       410    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.964426    Pr < W       0.2366
+                              Kolmogorov-Smirnov    D     0.086225    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.045301    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.378380    Pr > A-Sq   >0.2500
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max        1.4950
+                                                 99%             1.4950
+                                                 95%             1.4605
+                                                 90%             1.4185
+                                                 75% Q3          1.1620
+                                                 50% Median      0.9950
+                                                 25% Q1          0.7610
+                                                 10%             0.6635
+                                                 5%              0.6325
+                                                 1%              0.5210
+                                                 0% Min          0.5210
+
+
+                                                  Extreme Observations
+ 
+                                         -----Lowest----        ----Highest----
+ 
+                                          Value      Obs         Value      Obs
+
+                                          0.521       37         1.387       32
+                                          0.630        8         1.450       14
+                                          0.635       21         1.459       34
+                                          0.661       23         1.462       20
+                                          0.666       15         1.495       36
+
+
+                                                   The Jenner System              11:14 Tuesday, December 15, 2026     5
+
+                                                The UNIVARIATE Procedure
+                                           Variable:  Healthy_life_expectancy
+
+                                                        Moments
+
+                            N                          40    Sum Weights                 40
+                            Mean                 0.556525    Sum Observations        22.261
+                            Std Deviation      0.20355986    Variance            0.04143661
+                            Skewness           0.33593484    Kurtosis            -1.1521611
+                            Uncorrected SS      14.004831    Corrected SS        1.61602797
+                            Coeff Variation    36.5769472    Std Error Mean      0.03218564
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.556525     Std Deviation            0.20356
+                                 Median   0.517000     Variance                 0.04144
+                                 Mode     0.334000     Range                    0.70900
+                                                       Interquartile Range      0.34350
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   17.2911    Pr > |t|    <.0001
+                                    Sign           M        20    Pr >= |M|   <.0001
+                                    Signed Rank    S       410    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.932706    Pr < W       0.0198
+                              Kolmogorov-Smirnov    D     0.118993    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.150435    Pr > W-Sq    0.0229
+                              Anderson-Darling      A-Sq  0.923076    Pr > A-Sq    0.0186
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max        0.9650
+                                                 99%             0.9650
+                                                 95%             0.8755
+                                                 90%             0.8620
+                                                 75% Q3          0.7195
+                                                 50% Median      0.5170
+                                                 25% Q1          0.3760
+                                                 10%             0.3160
+                                                 5%              0.2940
+                                                 1%              0.2560
+                                                 0% Min          0.2560
+
+
+                                                  Extreme Observations
+ 
+                                         -----Lowest----        ----Highest----
+ 
+                                          Value      Obs         Value      Obs
+
+                                          0.256        2         0.861       34
+                                          0.283       18         0.863       22
+                                          0.305       33         0.872       10
+                                          0.315        4         0.879       21
+                                          0.317       32         0.965       27
+
+
+                                                   The Jenner System              11:14 Tuesday, December 15, 2026     6
+
+                                                The UNIVARIATE Procedure
+                                        Variable:  Freedom_to_make_life_choices
+
+                                                        Moments
+
+                            N                          40    Sum Weights                 40
+                            Mean                   0.3394    Sum Observations        13.576
+                            Std Deviation       0.1691567    Variance            0.02861399
+                            Skewness           0.13727406    Kurtosis            -1.4551471
+                            Uncorrected SS        5.72364    Corrected SS         1.1159456
+                            Coeff Variation    49.8399239    Std Error Mean      0.02674602
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.339400     Std Deviation            0.16916
+                                 Median   0.338500     Variance                 0.02861
+                                 Mode     0.114000     Range                    0.49000
+                                                       Interquartile Range      0.32000
+
+                         Note: The mode displayed is the smallest of 4 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  12.68974    Pr > |t|    <.0001
+                                    Sign           M        20    Pr >= |M|   <.0001
+                                    Signed Rank    S       410    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.907977    Pr < W       0.0033
+                              Kolmogorov-Smirnov    D     0.142152    Pr > D       0.0409
+                              Cramer-von Mises      W-Sq  0.154761    Pr > W-Sq    0.0208
+                              Anderson-Darling      A-Sq  1.105568    Pr > A-Sq    0.0063
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max        0.5970
+                                                 99%             0.5970
+                                                 95%             0.5945
+                                                 90%             0.5735
+                                                 75% Q3          0.4975
+                                                 50% Median      0.3385
+                                                 25% Q1          0.1775
+                                                 10%             0.1265
+                                                 5%              0.1140
+                                                 1%              0.1070
+                                                 0% Min          0.1070
+
+
+                                                  Extreme Observations
+ 
+                                         -----Lowest----        ----Highest----
+ 
+                                          Value      Obs         Value      Obs
+
+                                          0.107       33         0.573       31
+                                          0.114       26         0.574        3
+                                          0.114       23         0.592       25
+                                          0.126       19         0.597       11
+                                          0.127       17         0.597       21
+
+
+                                                   The Jenner System              11:14 Tuesday, December 15, 2026     7
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  Generosity
+
+                                                        Moments
+
+                            N                          40    Sum Weights                 40
+                            Mean                 0.184075    Sum Observations         7.363
+                            Std Deviation      0.12311604    Variance            0.01515756
+                            Skewness           0.12102356    Kurtosis            -1.0664684
+                            Uncorrected SS       1.946489    Corrected SS        0.59114477
+                            Coeff Variation    66.8836268    Std Error Mean      0.01946635
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.184075     Std Deviation            0.12312
+                                 Median   0.195500     Variance                 0.01516
+                                 Mode     0.101000     Range                    0.39200
+                                                       Interquartile Range      0.19300
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  9.456059    Pr > |t|    <.0001
+                                    Sign           M      19.5    Pr >= |M|   <.0001
+                                    Signed Rank    S       390    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.938888    Pr < W       0.0317
+                              Kolmogorov-Smirnov    D     0.091264    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.080147    Pr > W-Sq    0.2079
+                              Anderson-Darling      A-Sq  0.637611    Pr > A-Sq    0.0920
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max        0.3920
+                                                 99%             0.3920
+                                                 95%             0.3845
+                                                 90%             0.3675
+                                                 75% Q3          0.2700
+                                                 50% Median      0.1955
+                                                 25% Q1          0.0770
+                                                 10%             0.0175
+                                                 5%              0.0055
+                                                 1%              0.0000
+                                                 0% Min          0.0000
+
+
+                                                  Extreme Observations
+ 
+                                         -----Lowest----        ----Highest----
+ 
+                                          Value      Obs         Value      Obs
+
+                                          0.000       19         0.360       17
+                                          0.002       37         0.375       27
+                                          0.009       22         0.381       16
+                                          0.011       26         0.388       33
+                                          0.024       12         0.392       32
+
+
+                                                   The Jenner System              11:14 Tuesday, December 15, 2026     8
+
+                                                The UNIVARIATE Procedure
+                                          Variable:  Perceptions_of_corruption
+
+                                                        Moments
+
+                            N                          40    Sum Weights                 40
+                            Mean                    0.266    Sum Observations         10.64
+                            Std Deviation      0.12053768    Variance            0.01452933
+                            Skewness            -0.369525    Kurtosis             -1.011031
+                            Uncorrected SS       3.396884    Corrected SS          0.566644
+                            Coeff Variation    45.3149189    Std Error Mean      0.01905868
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.266000     Std Deviation            0.12054
+                                 Median   0.296500     Variance                 0.01453
+                                 Mode     0.218000     Range                    0.41700
+                                                       Interquartile Range      0.20100
+
+                         Note: The mode displayed is the smallest of 3 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  13.95689    Pr > |t|    <.0001
+                                    Sign           M        20    Pr >= |M|   <.0001
+                                    Signed Rank    S       410    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.941684    Pr < W       0.0394
+                              Kolmogorov-Smirnov    D     0.146557    Pr > D       0.0291
+                              Cramer-von Mises      W-Sq  0.137860    Pr > W-Sq    0.0346
+                              Anderson-Darling      A-Sq  0.794249    Pr > A-Sq    0.0380
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max        0.4450
+                                                 99%             0.4450
+                                                 95%             0.4340
+                                                 90%             0.4075
+                                                 75% Q3          0.3615
+                                                 50% Median      0.2965
+                                                 25% Q1          0.1605
+                                                 10%             0.1015
+                                                 5%              0.0490
+                                                 1%              0.0280
+                                                 0% Min          0.0280
+
+
+                                                  Extreme Observations
+ 
+                                         -----Lowest----        ----Highest----
+ 
+                                          Value      Obs         Value      Obs
+
+                                          0.028        5         0.405       28
+                                          0.030       18         0.410       35
+                                          0.068       19         0.428       22
+                                          0.077       31         0.440       23
+                                          0.126       26         0.445       27
+
+                                                   The Jenner System              11:14 Tuesday, December 15, 2026     9
+
+                                                   The CORR Procedure
+
+ 7  Variables:  Score    GDP_per_capita Social_support Healthy_life_expectancy Freedom_to_make_life_choices Generosity
+                Perceptions_of_corruption
+
+
+                                                   Simple Statistics
+
+           Variable                             N        Mean     Std Dev         Sum     Minimum     Maximum
+
+           Score                               40     5.08915     0.74487   203.56600     3.92000     6.71400
+           GDP_per_capita                      40     0.81638     0.44059    32.65500     0.20600     1.57200
+           Social_support                      40     0.99933     0.26258    39.97300     0.52100     1.49500
+           Healthy_life_expectancy             40     0.55653     0.20356    22.26100     0.25600     0.96500
+           Freedom_to_make_life_choices        40     0.33940     0.16916    13.57600     0.10700     0.59700
+           Generosity                          40     0.18408     0.12312     7.36300     0.00000     0.39200
+           Perceptions_of_corruption           40     0.26600     0.12054    10.64000     0.02800     0.44500
+
+
+                                       Pearson Correlation Coefficients, N = 40
+                                              Prob > |r| under H0: Rho=0
+
+                                               Score  GDP_per_capita  Social_support  Healthy_life_expectancy
+
+          Score                              1.00000         0.70487         0.32023                  0.31765
+                                                              <.0001          0.0440                   0.0458
+
+          GDP_per_capita                     0.70487         1.00000        -0.03505                 -0.15475
+                                              <.0001                          0.8300                   0.3404
+
+          Social_support                     0.32023        -0.03505         1.00000                  0.03230
+                                              0.0440          0.8300                                   0.8432
+
+          Healthy_life_expectancy            0.31765        -0.15475         0.03230                  1.00000
+                                              0.0458          0.3404          0.8432
+
+          Freedom_to_make_life_choices       0.47325         0.20108         0.05751                  0.20382
+                                              0.0020          0.2134          0.7245                   0.2071
+
+          Generosity                         0.21869        -0.08299         0.29913                  0.16342
+                                              0.1752          0.6107          0.0608                   0.3137
+
+          Perceptions_of_corruption          0.17319         0.15577        -0.03936                 -0.08605
+                                              0.2852          0.3371          0.8095                   0.5975
+
+
+                                        Freedom_to_make_life_choices    Generosity  Perceptions_of_corruption
+
+          Score                                              0.47325       0.21869                    0.17319
+                                                              0.0020        0.1752                     0.2852
+
+          GDP_per_capita                                     0.20108      -0.08299                    0.15577
+                                                              0.2134        0.6107                     0.3371
+
+          Social_support                                     0.05751       0.29913                   -0.03936
+                                                              0.7245        0.0608                     0.8095
+
+          Healthy_life_expectancy                            0.20382       0.16342                   -0.08605
+                                                              0.2071        0.3137                     0.5975
+
+          Freedom_to_make_life_choices                       1.00000       0.22040                   -0.15376
+                                                                            0.1717                     0.3435
+
+          Generosity                                         0.22040       1.00000                    0.11458
+                                                              0.1717                                   0.4814
+
+          Perceptions_of_corruption                         -0.15376       0.11458                    1.00000
+                                                              0.3435        0.4814
+
